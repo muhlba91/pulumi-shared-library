@@ -9,7 +9,7 @@ require (
 	github.com/pulumi/pulumi-github/sdk/v6 v6.15.1
 	github.com/pulumi/pulumi-gitlab/sdk/v10 v10.5.0
 	github.com/pulumi/pulumi-google-native/sdk v0.32.0
-	github.com/pulumi/pulumi-hcloud/sdk v1.44.0
+	github.com/pulumi/pulumi-hcloud/sdk v1.45.0
 	github.com/pulumi/pulumi-kubernetes/sdk/v4 v4.35.2
 	github.com/pulumi/pulumi-postgresql/sdk/v3 v3.18.3
 	github.com/pulumi/pulumi-pulumiservice/sdk v1.11.0
