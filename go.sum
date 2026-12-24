@@ -221,6 +221,8 @@ github.com/pulumi/pulumi-kubernetes/sdk/v4 v4.35.2 h1:40GWzZv7tl/rCbYsoBToxpFti3
 github.com/pulumi/pulumi-kubernetes/sdk/v4 v4.35.2/go.mod h1:44QBs5gQgCEoXHZ8W4Blx9KMUfuf2xkaCpeg6aQJEV4=
 github.com/pulumi/pulumi-postgresql/sdk/v3 v3.18.3 h1:Xg7R1cD5tTrbrk7ftv4bD8EpA0ALhrwHasuTt5u1RYY=
 github.com/pulumi/pulumi-postgresql/sdk/v3 v3.18.3/go.mod h1:R2EHqP2scIxbvM0Ua1z3iwWnW0yqOHRShKqZBTxI+J8=
+github.com/pulumi/pulumi-postgresql/sdk/v3 v3.18.4 h1:lqiCsJZd0TUGddGRzN2WrF4rJFc9pe0qT1f4l6dmdxE=
+github.com/pulumi/pulumi-postgresql/sdk/v3 v3.18.4/go.mod h1:bQbiJdwUYvBPjl5MRzyGi3jJbeOasON23/dvBYCGw+s=
 github.com/pulumi/pulumi-pulumiservice/sdk v1.7.0 h1:qnSF1lsYl8hnpb/aFrp79C4rC7ludZPmiEfSMqCQxSY=
 github.com/pulumi/pulumi-pulumiservice/sdk v1.7.0/go.mod h1:3Pr6nrLU3KlGhe4LBMwBPh251OxuEynaadfNoHwkrwQ=
 github.com/pulumi/pulumi-pulumiservice/sdk v1.8.0 h1:M+7Emrwbjq9Z7H9RkPjV8THTDmpqYW7DOKdiabwb9H4=
