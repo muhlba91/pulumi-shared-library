@@ -14,7 +14,7 @@ require (
 	github.com/pulumi/pulumi-postgresql/sdk/v3 v3.18.4
 	github.com/pulumi/pulumi-pulumiservice/sdk v1.12.0
 	github.com/pulumi/pulumi-random/sdk/v4 v4.21.7
-	github.com/pulumi/pulumi-tls/sdk/v5 v5.6.3
+	github.com/pulumi/pulumi-tls/sdk/v5 v5.6.4
 	github.com/pulumi/pulumi-vault/sdk/v7 v7.15.1
 	github.com/pulumi/pulumi/sdk/v3 v3.283.0
 	github.com/pulumiverse/pulumi-scaleway/sdk v1.65.0
