@@ -19,7 +19,7 @@ require (
 	github.com/pulumi/pulumi/sdk/v3 v3.284.0
 	github.com/pulumiverse/pulumi-scaleway/sdk v1.65.0
 	github.com/pulumiverse/pulumi-time/sdk v0.1.0
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/stretchr/testify v1.12.1
 )
 
